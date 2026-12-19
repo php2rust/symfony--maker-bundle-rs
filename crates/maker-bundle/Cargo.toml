@@ -1,0 +1,15 @@
+[package]
+name = "php2rust-symfony-maker-bundle"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+autotests = false
+description = "Port of symfony/maker-bundle: the make:* commands' base (MakerCommand, Generator, FileManager) and its services"
+
+[[test]]
+name = "main"
+path = "tests/main.rs"
+
+[lints]
+workspace = true

@@ -1,0 +1,5 @@
+# Upstream packages: symfony/maker-bundle 1.68.0, the newest release, on the
+# Symfony 8.1 components of php2rust/zenstruck--foundry-rs's oracle install.
+# Checked out at upstream/<package> by scripts/fetch-upstream.sh.
+# package	version	reference	repository
+symfony/maker-bundle	1.68.0	1b0fb459594fdeb1d183065451c5e954babeb16c	https://github.com/symfony/maker-bundle.git

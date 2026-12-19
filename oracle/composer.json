@@ -1,0 +1,18 @@
+{
+    "description": "The recorders' Composer install: symfony/maker-bundle at the version parity/packages.tsv pins, with the Symfony 8.1 releases and doctrine/inflector php2rust/zenstruck--foundry-rs's oracle installs.",
+    "require": {
+        "symfony/maker-bundle": "1.68.0",
+        "doctrine/inflector": "2.1.0",
+        "symfony/config": "8.1.10",
+        "symfony/console": "8.1.9",
+        "symfony/dependency-injection": "8.1.10",
+        "symfony/framework-bundle": "8.1.10",
+        "symfony/http-kernel": "8.1.11"
+    },
+    "config": {
+        "allow-plugins": false,
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
