@@ -237,6 +237,12 @@ impl Generator {
         ))
     }
 
+    /// `getRootNamespace()`.
+    #[must_use]
+    pub const fn get_root_namespace(&self) -> &PhpString {
+        &self.namespace_prefix
+    }
+
     /// `getRootDirectory()`.
     #[must_use]
     pub fn get_root_directory(&self) -> &PhpString {
