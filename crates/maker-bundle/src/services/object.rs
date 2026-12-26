@@ -63,6 +63,9 @@ impl<T: ?Sized + Send + Sync + 'static> PhpObject for ServiceObject<T> {
     fn instance_of(&self, class: &str) -> bool {
         let class = class.trim_start_matches('\\');
         self.class.eq_ignore_ascii_case(class)
-            || self.interfaces.iter().any(|i| i.eq_ignore_ascii_case(class))
+            || self
+                .interfaces
+                .iter()
+                .any(|i| i.eq_ignore_ascii_case(class))
     }
 }

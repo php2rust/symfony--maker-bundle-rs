@@ -9,7 +9,7 @@ use maker_bundle::DependencyBuilder;
 use maker_bundle::dependency_builder::Requirement::{self, Optional, Required};
 use maker_bundle::dependency_builder::Section::{self, Require, RequireDev};
 use rstest::rstest;
-use symfony_error_handler::engine::classes::{ClassEntry, ClassKind, declare_class};
+use symfony_error_handler::engine::{ClassEntry, ClassKind, declare_class};
 
 fn builder(dependencies: &[(&str, &str, Requirement, Section)]) -> DependencyBuilder {
     let mut builder = DependencyBuilder::new();
@@ -74,13 +74,21 @@ fn test_get_missing_dependencies_no_missing_required() {
         ("Bar", "bar-package", Optional, Require),
     ]);
 
-    assert!(builder.get_missing_dependencies().unwrap().is_empty());
+    assert_eq!(
+        builder.get_missing_dependencies().unwrap(),
+        Vec::<String>::new()
+    );
 }
 
 #[test]
 fn test_get_missing_dependencies_based_on_traits_and_interfaces() {
     let builder = builder(&[
-        ("DummyInterface", "dummy-interface-package", Required, Require),
+        (
+            "DummyInterface",
+            "dummy-interface-package",
+            Required,
+            Require,
+        ),
         ("DummyTrait", "dummy-trait-package", Required, Require),
     ]);
 
@@ -92,7 +100,10 @@ fn test_get_missing_dependencies_based_on_traits_and_interfaces() {
     declare("DummyInterface", ClassKind::Interface);
     declare("DummyTrait", ClassKind::Trait);
 
-    assert!(builder.get_missing_dependencies().unwrap().is_empty());
+    assert_eq!(
+        builder.get_missing_dependencies().unwrap(),
+        Vec::<String>::new()
+    );
 }
 
 #[rstest]

@@ -9,9 +9,9 @@
 
 use std::sync::OnceLock;
 
+use doctrine_inflector::{Inflector, InflectorError, InflectorFactory};
 use php_value::string::{WORD_SEPARATORS, lcfirst, str_replace, trim, truthy, ucfirst, ucwords};
 use php_value::{PhpString, Thrown, Value, compare, ops, random};
-use php2rust_doctrine_inflector::{Inflector, InflectorError, InflectorFactory};
 use symfony_dependency_injection::Container;
 
 /// `final class Str`.
@@ -32,7 +32,7 @@ impl Str {
 
     /// Ensures that the given string ends with the given suffix. If the string
     /// already contains the suffix, it's not added twice. It's case-insensitive
-    /// (e.g. value: 'Foocommand' suffix: 'Command' -> result: 'FooCommand').
+    /// (e.g. value: 'Foocommand' suffix: 'Command' -> result: `'FooCommand'`).
     #[must_use]
     pub fn add_suffix(value: &[u8], suffix: &[u8]) -> PhpString {
         PhpString::from([Self::without_suffix(value, suffix), suffix].concat())
@@ -242,7 +242,9 @@ impl Str {
             .rposition(|b| *b == b'_')
             .map_or(0, |position| position + 1);
         let word = inflect(Self::get_inflector()?, &snake[start..]);
-        Ok(Self::as_lower_camel_case(&[&snake[..start], &word].concat()))
+        Ok(Self::as_lower_camel_case(
+            &[&snake[..start], &word].concat(),
+        ))
     }
 
     /// `getRandomTerm()`.

@@ -11,8 +11,8 @@
 //! Upstream: symfony/maker-bundle src/DependencyBuilder.php
 
 use php_value::Thrown;
-use symfony_error_handler::engine::autoload;
-use symfony_error_handler::engine::classes::ClassKind;
+use symfony_error_handler::engine;
+use symfony_error_handler::engine::ClassKind;
 
 /// `$required`.
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
@@ -183,7 +183,7 @@ fn calculate_missing_dependencies(dependencies: &[Dependency]) -> Result<Vec<Str
 /// `class_exists($class) || interface_exists($class) || trait_exists($class)`.
 fn exists(class: &str) -> Result<bool, Thrown> {
     for kind in [ClassKind::Class, ClassKind::Interface, ClassKind::Trait] {
-        if autoload::exists(class, kind)? {
+        if engine::exists(class, kind)? {
             return Ok(true);
         }
     }

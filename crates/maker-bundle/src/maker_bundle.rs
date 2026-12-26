@@ -32,15 +32,14 @@ use symfony_dependency_injection::{ContainerBuilder, Result};
 use symfony_finder::embedded;
 use symfony_http_kernel::bundle::AbstractBundle;
 
-use crate::config;
 use crate::dependency_injection::compiler_pass::{
     MakeCommandRegistrationPass, RemoveMissingParametersPass,
 };
 use crate::maker::MAKER_INTERFACE;
 use crate::poison::lock;
-use crate::services;
 use crate::string::trim_byte;
 use crate::validator::Validator;
+use crate::{config, services};
 
 /// The package directory, relative to the embedded vendor directory.
 const DIR: &str = "symfony/maker-bundle";
@@ -145,9 +144,7 @@ impl ConfigurableExtensionInterface for MakerBundle {
         services
             .get("maker.autoloader_finder")?
             .arg(0, root_namespace.clone())?;
-        services
-            .get("maker.generator")?
-            .arg(1, root_namespace)?;
+        services.get("maker.generator")?.arg(1, root_namespace)?;
 
         lock(container)
             .register_for_autoconfiguration(MAKER_INTERFACE)

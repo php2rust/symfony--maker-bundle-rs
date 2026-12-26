@@ -7,7 +7,7 @@
 
 use std::path::PathBuf;
 
-use symfony_error_handler::engine::autoload::ClassLoader;
+use symfony_error_handler::engine::ClassLoader;
 
 use crate::support::{autoload, autoloader_util};
 
@@ -35,7 +35,10 @@ fn test_get_path_for_future_class() {
         (r"App\Foo", "src/Foo.php"),
         (r"App\Entity\Product", "src/Entity/Product.php"),
         (r"Totally\Weird", "fallback_dir/Totally/Weird.php"),
-        (r"Also\In\Src\Some\OtherClass", "src/SubDir/Some/OtherClass.php"),
+        (
+            r"Also\In\Src\Some\OtherClass",
+            "src/SubDir/Some/OtherClass.php",
+        ),
         (r"Other\Namespace\Admin\Foo", "lib/Admin/Foo.php"),
         (
             r"Psr0\Package\Admin\Bar",

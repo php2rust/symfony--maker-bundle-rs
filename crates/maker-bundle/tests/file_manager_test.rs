@@ -5,8 +5,8 @@
 //!
 //! Upstream: symfony/maker-bundle tests/FileManagerTest.php
 
-use std::fs;
 use std::sync::Arc;
+use std::{env, fs, process};
 
 use maker_bundle::util::MakerFileLinkFormatter;
 use maker_bundle::{ConsoleStyle, FileManager};
@@ -93,7 +93,7 @@ fn test_path_for_template(
 /// already, so the same message is written to a decorated output.
 #[test]
 fn test_with_maker_file_link_formatter() {
-    let root = std::env::temp_dir().join(format!("maker-file-manager-{}", std::process::id()));
+    let root = env::temp_dir().join(format!("maker-file-manager-{}", process::id()));
     fs::create_dir_all(&root).unwrap();
     fs::write(root.join("myfile"), "").unwrap();
     let root_directory = path::from_path(&root);
@@ -108,7 +108,9 @@ fn test_with_maker_file_link_formatter() {
     let input = Input::array(PhpArray::new(), None).unwrap();
     let mut output = BufferedOutput::new(None, true, None);
     let mut io = ConsoleStyle::new(&input, &mut output).unwrap();
-    file_manager.dump_file(b"myfile", b"", Some(&mut io)).unwrap();
+    file_manager
+        .dump_file(b"myfile", b"", Some(&mut io))
+        .unwrap();
     fs::remove_dir_all(&root).unwrap();
 
     let directory = String::from_utf8(root_directory).unwrap();

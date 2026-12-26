@@ -61,7 +61,10 @@ pub(super) fn configure(container: &ContainerConfigurator) -> Result<()> {
         .tag("kernel.event_subscriber", PhpArray::new())?;
 
     services
-        .set(Some("maker.auto_command.abstract"), Some(MakerCommand::CLASS))?
+        .set(
+            Some("maker.auto_command.abstract"),
+            Some(MakerCommand::CLASS),
+        )?
         .r#abstract(true)?
         .args(php_array![
             "",

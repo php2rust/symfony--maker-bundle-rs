@@ -9,7 +9,7 @@ use std::sync::Arc;
 
 use maker_bundle::Generator;
 use rstest::rstest;
-use symfony_error_handler::engine::classes::{ClassEntry, declare_class};
+use symfony_error_handler::engine::{ClassEntry, declare_class};
 
 use crate::support::{autoload, file_manager, psr4};
 
@@ -31,13 +31,7 @@ use crate::support::{autoload, file_manager, psr4};
     r"Bar\Baz"
 )]
 #[case::enty_fqcn(r"\App\Entity\User", r"Entity\", "", r"App\Entity\User", "User")]
-#[case::non_prefixed_fake_fqcn(
-    r"App\Entity\User",
-    "",
-    "",
-    r"App\App\Entity\User",
-    r"Entity\User"
-)]
+#[case::non_prefixed_fake_fqcn(r"App\Entity\User", "", "", r"App\App\Entity\User", r"Entity\User")]
 #[case::real_fqcn_with_suffix(
     r"Symfony\Bundle\MakerBundle\Tests\Generator",
     "Test",
@@ -74,7 +68,10 @@ fn test_create_class_name_details(
         .create_class_name_details(name.as_bytes(), prefix.as_bytes(), suffix.as_bytes(), "")
         .unwrap();
 
-    assert_eq!(*class_name_details.get_full_name(), expected_full_class_name);
+    assert_eq!(
+        *class_name_details.get_full_name(),
+        expected_full_class_name
+    );
     assert_eq!(
         class_name_details.get_relative_name(),
         expected_relative_class_name

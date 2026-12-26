@@ -13,8 +13,8 @@
 use std::str;
 
 use php_value::{PhpString, Thrown};
-use symfony_error_handler::engine::autoload;
-use symfony_error_handler::engine::classes::ClassKind;
+use symfony_error_handler::engine;
+use symfony_error_handler::engine::ClassKind;
 
 use crate::exception::RuntimeCommandException;
 use crate::string::{Str, is_php_label, ltrim};
@@ -69,7 +69,12 @@ impl Validator {
         for piece in ltrim(class_name, b'\\').split(|b| *b == b'\\') {
             if str::from_utf8(piece).is_err() {
                 return Err(error(
-                    [b"\"".as_slice(), piece, b"\" is not a UTF-8-encoded string."].concat(),
+                    [
+                        b"\"".as_slice(),
+                        piece,
+                        b"\" is not a UTF-8-encoded string.",
+                    ]
+                    .concat(),
                 ));
             }
 
@@ -124,7 +129,7 @@ impl Validator {
     pub fn class_does_not_exist(class_name: &[u8]) -> Result<PhpString, Thrown> {
         Self::not_blank(Some(class_name))?;
 
-        if autoload::exists(&String::from_utf8_lossy(class_name), ClassKind::Class)? {
+        if engine::exists(&String::from_utf8_lossy(class_name), ClassKind::Class)? {
             return Err(RuntimeCommandException::thrown(
                 [b"Class \"".as_slice(), class_name, b"\" already exists."].concat(),
             ));

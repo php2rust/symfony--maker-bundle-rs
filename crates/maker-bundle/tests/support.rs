@@ -8,7 +8,7 @@ use std::sync::Arc;
 
 use maker_bundle::FileManager;
 use maker_bundle::util::{AutoloaderUtil, ComposerAutoloaderFinder, MakerFileLinkFormatter};
-use symfony_error_handler::engine::autoload::{
+use symfony_error_handler::engine::{
     Autoloader, ClassLoader, spl_autoload_register, spl_autoload_unregister_all,
 };
 use symfony_error_handler::error_renderer::file_link_formatter::FileLinkFormatter;
@@ -30,9 +30,9 @@ pub fn psr4(prefixes: &[&str]) -> ClassLoader {
 
 /// An `AutoloaderUtil` that finds the class loader of `App\`.
 pub fn autoloader_util() -> Arc<AutoloaderUtil> {
-    Arc::new(AutoloaderUtil::new(Arc::new(ComposerAutoloaderFinder::new(
-        b"App\\",
-    ))))
+    Arc::new(AutoloaderUtil::new(Arc::new(
+        ComposerAutoloaderFinder::new(b"App\\"),
+    )))
 }
 
 pub fn file_manager(root_directory: &str, twig_default_path: Option<&str>) -> FileManager {

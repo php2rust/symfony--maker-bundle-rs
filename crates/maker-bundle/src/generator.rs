@@ -201,9 +201,8 @@ impl Generator {
         suffix: &[u8],
         validation_error_message: &str,
     ) -> Result<ClassNameDetails, Thrown> {
-        let full_namespace_prefix = PhpString::from(
-            [self.namespace_prefix.as_bytes(), b"\\", namespace_prefix].concat(),
-        );
+        let full_namespace_prefix =
+            PhpString::from([self.namespace_prefix.as_bytes(), b"\\", namespace_prefix].concat());
         let class_name = if let Some(class_name) = name.strip_prefix(b"\\") {
             // class is already "absolute" - leave it alone (but strip opening \)
             PhpString::from(class_name)
@@ -272,12 +271,6 @@ impl Generator {
 
         lock(&self.state).pending_operations.clear();
         Ok(())
-    }
-
-    /// `getRootNamespace()`.
-    #[must_use]
-    pub const fn get_root_namespace(&self) -> &PhpString {
-        &self.namespace_prefix
     }
 
     /// Get the full path of each file created by the Generator.

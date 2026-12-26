@@ -9,7 +9,7 @@ use std::path::PathBuf;
 
 use maker_bundle::util::ComposerAutoloaderFinder;
 use rstest::rstest;
-use symfony_error_handler::engine::autoload::{ClassLoader, spl_autoload_unregister_all};
+use symfony_error_handler::engine::{ClassLoader, spl_autoload_unregister_all};
 
 use crate::support::autoload;
 

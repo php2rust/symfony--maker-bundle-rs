@@ -14,7 +14,7 @@
 use std::sync::Arc;
 
 use php_value::{PhpString, Thrown, path};
-use symfony_error_handler::engine::autoload::ClassLoader;
+use symfony_error_handler::engine::ClassLoader;
 
 use super::ComposerAutoloaderFinder;
 use crate::string::trim_byte;
@@ -83,8 +83,7 @@ impl AutoloaderUtil {
             .get_prefixes_psr4()
             .iter()
             .find(|(prefix, _)| class_name.starts_with(prefix.as_bytes()))
-            .map(|(prefix, _)| PhpString::from(prefix.as_str()))
-            .unwrap_or_default())
+            .map_or_default(|(prefix, _)| PhpString::from(prefix.as_str())))
     }
 
     /// Returns if the namespace is configured by composer autoloader.

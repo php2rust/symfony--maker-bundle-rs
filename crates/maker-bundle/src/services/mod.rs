@@ -49,16 +49,19 @@ pub fn maker_value(class: &str, maker: Arc<dyn MakerInterface>) -> Value {
 /// `getCommandDescription()`, which `MakeCommandRegistrationPass` calls.
 #[must_use]
 pub fn with_command(metadata: ClassMetadata, name: &str, description: &str) -> ClassMetadata {
-    [("getCommandName", name), ("getCommandDescription", description)]
-        .into_iter()
-        .fold(metadata, |metadata, (method, value)| {
-            metadata.with_method(
-                MethodMetadata::public(method)
-                    .with_static(true)
-                    .with_return_type("string")
-                    .with_returns(Value::from(value)),
-            )
-        })
+    [
+        ("getCommandName", name),
+        ("getCommandDescription", description),
+    ]
+    .into_iter()
+    .fold(metadata, |metadata, (method, value)| {
+        metadata.with_method(
+            MethodMetadata::public(method)
+                .with_static(true)
+                .with_return_type("string")
+                .with_returns(Value::from(value)),
+        )
+    })
 }
 
 /// A thrown PHP error as the container's error.
@@ -168,13 +171,7 @@ fn file_manager(arguments: &PhpArray) -> Result<Value> {
     let class = FileManager::CLASS;
     let twig_default_path = argument(arguments, 4, "twigDefaultPath").to_php_string();
     let file_manager = FileManager::new(
-        service(
-            arguments,
-            class,
-            1,
-            "autoloaderUtil",
-            AutoloaderUtil::CLASS,
-        )?,
+        service(arguments, class, 1, "autoloaderUtil", AutoloaderUtil::CLASS)?,
         service(
             arguments,
             class,

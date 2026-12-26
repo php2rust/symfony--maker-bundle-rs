@@ -18,16 +18,14 @@ fn process_configuration(configs: &PhpArray) -> Result<PhpArray, Error> {
     Processor::new().process_configuration(&configuration, configs)
 }
 
-fn assert_config(config: &PhpArray, namespace: &str, final_classes: bool, final_entities: bool) {
+/// `$config`'s root namespace, and the options that make final classes and
+/// final entities.
+fn assert_config(config: &PhpArray, namespace: &str, finals: [bool; 2]) {
     let get = |key: &str| config.get(&Key::from(key)).cloned();
     assert_eq!(get("root_namespace"), Some(Value::from(namespace)));
     assert_eq!(
-        get("generate_final_classes"),
-        Some(Value::Bool(final_classes))
-    );
-    assert_eq!(
-        get("generate_final_entities"),
-        Some(Value::Bool(final_entities))
+        ["generate_final_classes", "generate_final_entities"].map(get),
+        finals.map(|value| Some(Value::Bool(value)))
     );
 }
 
@@ -35,7 +33,7 @@ fn assert_config(config: &PhpArray, namespace: &str, final_classes: bool, final_
 fn test_default_configuration() {
     let config = process_configuration(&PhpArray::new()).unwrap();
 
-    assert_config(&config, "App", true, false);
+    assert_config(&config, "App", [true, false]);
 }
 
 #[test]
@@ -49,7 +47,7 @@ fn test_all_options_configured() {
     ])
     .unwrap();
 
-    assert_config(&config, "Custom\\Name\\Space", false, true);
+    assert_config(&config, "Custom\\Name\\Space", [false, true]);
 }
 
 #[test]
@@ -61,5 +59,8 @@ fn test_invalid_root_namespace_with_reserved_keyword() {
 
     assert_eq!(*error.class(), Class::InvalidConfiguration);
     let message = String::from_utf8_lossy(error.get_message());
-    assert!(message.contains("\"Class\" is a reserved keyword"), "{message}");
+    assert!(
+        message.contains("\"Class\" is a reserved keyword"),
+        "{message}"
+    );
 }

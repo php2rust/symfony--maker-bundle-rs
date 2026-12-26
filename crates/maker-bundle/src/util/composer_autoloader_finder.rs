@@ -1,7 +1,7 @@
 //! Port of `ComposerAutoloaderFinder`: the Composer autoloader that loads
 //! the application's classes.
 //!
-//! The autoloaders are those of [`symfony_error_handler::engine::autoload`]:
+//! The autoloaders are those of [`symfony_error_handler::engine`]:
 //! an application registers a `ClassLoader` with its Composer prefixes
 //! there.
 //!
@@ -18,7 +18,7 @@
 use std::sync::{Arc, OnceLock};
 
 use php_value::{PhpString, Thrown};
-use symfony_error_handler::engine::autoload::{self, Autoloader, ClassLoader};
+use symfony_error_handler::engine::{Autoloader, ClassLoader, spl_autoload_functions};
 
 use crate::string::rtrim;
 
@@ -32,8 +32,7 @@ pub struct ComposerAutoloaderFinder {
 
 impl ComposerAutoloaderFinder {
     /// `ComposerAutoloaderFinder::class`.
-    pub const CLASS: &'static str =
-        "Symfony\\Bundle\\MakerBundle\\Util\\ComposerAutoloaderFinder";
+    pub const CLASS: &'static str = "Symfony\\Bundle\\MakerBundle\\Util\\ComposerAutoloaderFinder";
 
     /// `new ComposerAutoloaderFinder($rootNamespace)`.
     #[must_use]
@@ -72,7 +71,7 @@ impl ComposerAutoloaderFinder {
     }
 
     fn find_composer_class_loader(&self) -> Option<Arc<ClassLoader>> {
-        autoload::spl_autoload_functions()
+        spl_autoload_functions()
             .iter()
             .filter_map(extract_composer_class_loader)
             .find(|class_loader| self.matches(class_loader))
