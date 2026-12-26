@@ -8,7 +8,7 @@ use std::sync::Arc;
 use maker_bundle::command::MakerCommand;
 use maker_bundle::dependency_injection::compiler_pass::MakeCommandRegistrationPass;
 use maker_bundle::maker::MAKER_INTERFACE;
-use maker_bundle::services::with_command;
+use maker_bundle::services::{register_classes, with_command};
 use php_value::{PhpArray, php_array};
 use symfony_dependency_injection::class_metadata::{ClassMetadata, ClassRegistry};
 use symfony_dependency_injection::compiler::CompilerPassInterface;
@@ -16,6 +16,7 @@ use symfony_dependency_injection::{ContainerBuilder, Definition, Result};
 
 fn process(interfaces: &[&str]) -> Result<ContainerBuilder> {
     let mut classes = ClassRegistry::new();
+    register_classes(&mut classes);
     classes.add_class(with_command(
         ClassMetadata::class(r"App\Maker").with_interfaces(interfaces),
         "make:my-thing",

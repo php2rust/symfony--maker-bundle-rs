@@ -103,6 +103,7 @@ fn string(arguments: &PhpArray, position: i64, name: &str) -> PhpString {
 /// class it has keeps its metadata.
 pub fn register_classes(registry: &mut ClassRegistry) {
     for class in [
+        ClassMetadata::interface(MAKER_INTERFACE),
         ClassMetadata::class(FileManager::CLASS).with_constructor(file_manager),
         ClassMetadata::class(ComposerAutoloaderFinder::CLASS).with_constructor(|arguments| {
             let finder = ComposerAutoloaderFinder::new(&string(arguments, 0, "rootNamespace"));
