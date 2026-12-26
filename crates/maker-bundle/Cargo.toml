@@ -1,11 +1,36 @@
 [package]
-name = "php2rust-symfony-maker-bundle"
-version = "0.1.0"
+name = "php2rs-rustfony-maker-bundle"
+# This crate's own version, then the version of symfony/maker-bundle it ports.
+version = "0.1.0+1.68.0"
 edition = "2024"
 license = "MIT"
+# Not published before the owner's decision.
 publish = false
 autotests = false
-description = "Port of symfony/maker-bundle: the make:* commands' base (MakerCommand, Generator, FileManager) and its services"
+description = "Unofficial Rust port of symfony/maker-bundle: the base of the make:* commands (MakerCommand, Generator, FileManager) and its services. Not affiliated with or endorsed by Symfony SAS"
+repository = "https://github.com/php2rust/symfony--maker-bundle-rs"
+homepage = "https://www.php2rust.io/"
+readme = "README.md"
+keywords = ["php", "php2rust", "symfony", "maker", "generator"]
+include = ["/src", "/README.md", "/LICENSE*"]
+
+[lib]
+name = "maker_bundle"
+
+[dependencies]
+php-value = { workspace = true }
+doctrine-inflector = { workspace = true }
+symfony-config = { workspace = true }
+symfony-console = { workspace = true }
+symfony-dependency-injection = { workspace = true }
+symfony-error-handler = { workspace = true }
+symfony-event-dispatcher = { workspace = true }
+symfony-filesystem = { workspace = true }
+symfony-finder = { workspace = true }
+symfony-http-kernel = { workspace = true }
+
+[dev-dependencies]
+rstest = { workspace = true }
 
 [[test]]
 name = "main"
