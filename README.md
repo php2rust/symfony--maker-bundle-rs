@@ -39,8 +39,10 @@ Left out:
   and `make:decorator`'s helper and compiler pass, with their services
 - `Generator`'s `generateFile()`, `generateTemplate()`,
   `generateController()` and `generateClassFromClassData()`
-- `Validator`'s other methods, whose tests stay pending: they need the
-  other makers
+- `Validator`'s other methods, which only the other makers call
+
+The class and test lists name these parts `n/a`, by the owner's decision of
+2026-12-25.
 
 ## Differences from PHP
 
@@ -66,8 +68,8 @@ Left out:
 
 | Package | Tests | Ported | n/a | Pending |
 |---|---:|---:|---:|---:|
-| symfony/maker-bundle | 255 | 0 | 0 | 255 |
-| **Total** | 255 | 0 | 0 | 255 |
+| symfony/maker-bundle | 255 | 37 | 218 | 0 |
+| **Total** | 255 | 37 | 218 | 0 |
 
 ## Checks
 

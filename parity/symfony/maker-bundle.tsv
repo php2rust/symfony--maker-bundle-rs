@@ -1,256 +1,256 @@
 # symfony/maker-bundle at 1b0fb459594fdeb1d183065451c5e954babeb16c: upstream test	method	status	rust test
-tests/BundleConfigurationTest.php	BundleConfigurationTest::testAllOptionsConfigured	pending	
-tests/BundleConfigurationTest.php	BundleConfigurationTest::testDefaultConfiguration	pending	
-tests/BundleConfigurationTest.php	BundleConfigurationTest::testInvalidRootNamespaceWithReservedKeyword	pending	
-tests/Command/MakerCommandTest.php	MakerCommandTest::testExceptionOnMissingDependencies	pending	
-tests/Command/MakerCommandTest.php	MakerCommandTest::testExceptionOnUnknownRootNamespace	pending	
-tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetAllRequiredDependencies	pending	
-tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependencies	pending	
-tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependenciesBasedOnTraitsAndInterfaces	pending	
-tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependenciesNoMissingRequired	pending	
-tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingPackagesMessage	pending	
-tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGetClass	pending	
-tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGetRealIds	pending	
-tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGuessRealIds	pending	
-tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testInvalidGetClass	pending	
-tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testSuggestIds	pending	
-tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testExceptionThrownWithInvalidDatabaseProvided	pending	
-tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testGetDefaultPorts	pending	
-tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testSkeletonReturnArrayForDesiredDatabase	pending	
-tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testSuggestedVersion	pending	
-tests/Doctrine/DoctrineHelperTest.php	DoctrineHelperTest::testCanColumnTypeBeInferredByPropertyType	pending	
-tests/Doctrine/DoctrineHelperTest.php	DoctrineHelperTest::testGetTypeConstant	pending	
-tests/Doctrine/EntityRegeneratorTest.php	EntityRegeneratorTest::testRegenerateEntities	pending	
-tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameGivenEventAsClass	pending	
-tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameReturnsNoType	pending	
-tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameReturnsType	pending	
-tests/EventRegistryTest.php	EventRegistryTest::testGetNewEventClassNameFromStandardList	pending	
-tests/EventRegistryTest.php	EventRegistryTest::testGetOldEventClassNameFromStandardList	pending	
-tests/FileManagerTest.php	FileManagerTest::testAbsolutizePath	pending	
-tests/FileManagerTest.php	FileManagerTest::testIsPathInVendor	pending	
-tests/FileManagerTest.php	FileManagerTest::testPathForTemplate	pending	
-tests/FileManagerTest.php	FileManagerTest::testRelativizePath	pending	
-tests/FileManagerTest.php	FileManagerTest::testWithMakerFileLinkFormatter	pending	
-tests/GeneratorTest.php	GeneratorTest::testCreateClassNameDetails	pending	
-tests/GeneratorTwigHelperTest.php	GeneratorTwigHelperTest::testGetEntityFieldPrintCode	pending	
-tests/Maker/FunctionalTest.php	FunctionalTest::testWiring	pending	
-tests/Maker/MakeAuthenticatorTest.php	MakeAuthenticatorTest::testExecute	pending	
-tests/Maker/MakeCommandTest.php	MakeCommandTest::testExecute	pending	
-tests/Maker/MakeControllerTest.php	MakeControllerTest::testExecute	pending	
-tests/Maker/MakeCrudTest.php	MakeCrudTest::testExecute	pending	
-tests/Maker/MakeDecoratorTest.php	MakeDecoratorTest::testExecute	pending	
-tests/Maker/MakeDockerDatabaseTest.php	MakeDockerDatabaseTest::testExecute	pending	
-tests/Maker/MakeEntityTest.php	MakeEntityTest::testExecute	pending	
-tests/Maker/MakeFixturesTest.php	MakeFixturesTest::testExecute	pending	
-tests/Maker/MakeFormTest.php	MakeFormTest::testExecute	pending	
-tests/Maker/MakeFunctionalTestTest.php	MakeFunctionalTestTest::testExecute	pending	
-tests/Maker/MakeListenerTest.php	MakeListenerTest::testExecute	pending	
-tests/Maker/MakeMessageTest.php	MakeMessageTest::testExecute	pending	
-tests/Maker/MakeMessengerMiddlewareTest.php	MakeMessengerMiddlewareTest::testExecute	pending	
-tests/Maker/MakeMigrationTest.php	MakeMigrationTest::testExecute	pending	
-tests/Maker/MakeRegistrationFormTest.php	MakeRegistrationFormTest::testExecute	pending	
-tests/Maker/MakeResetPasswordTest.php	MakeResetPasswordTest::testExecute	pending	
-tests/Maker/MakeScheduleTest.php	MakeScheduleTest::testExecute	pending	
-tests/Maker/MakeSerializerEncoderTest.php	MakeSerializerEncoderTest::testExecute	pending	
-tests/Maker/MakeSerializerNormalizerTest.php	MakeSerializerNormalizerTest::testExecute	pending	
-tests/Maker/MakeStimulusControllerTest.php	MakeStimulusControllerTest::testExecute	pending	
-tests/Maker/MakeSubscriberTest.php	MakeSubscriberTest::testExecute	pending	
-tests/Maker/MakeTestTest.php	MakeTestTest::testExecute	pending	
-tests/Maker/MakeTwigComponentTest.php	MakeTwigComponentTest::testExecute	pending	
-tests/Maker/MakeTwigExtensionTest.php	MakeTwigExtensionTest::testExecute	pending	
-tests/Maker/MakeUnitTestTest.php	MakeUnitTestTest::testExecute	pending	
-tests/Maker/MakeUserTest.php	MakeUserTest::testExecute	pending	
-tests/Maker/MakeValidatorTest.php	MakeValidatorTest::testExecute	pending	
-tests/Maker/MakeVoterTest.php	MakeVoterTest::testExecute	pending	
-tests/Maker/MakeWebhookTest.php	MakeWebhookTest::testExecute	pending	
-tests/Maker/Security/MakeCustomAuthenticatorTest.php	MakeCustomAuthenticatorTest::testExecute	pending	
-tests/Maker/Security/MakeFormLoginTest.php	MakeFormLoginTest::testExecute	pending	
-tests/RegexTest.php	RegexTest::testMakerTestEnvironmentGeneratedFilesRegex	pending	
-tests/RegexTest.php	RegexTest::testWebhookNameRegex	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGetAuthenticatorsFromConfig	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessEmailField	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessEmailGetter	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessFirewallName	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessPasswordSetter	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessUserClass	pending	
-tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessUserNameField	pending	
-tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForAuthenticator	pending	
-tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForFormLogin	pending	
-tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForJsonLogin	pending	
-tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForLogout	pending	
-tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForUserClass	pending	
-tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLoginAndLogoutMethod	pending	
-tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLoginMethod	pending	
-tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLogoutMethod	pending	
-tests/Security/UserClassBuilderTest.php	UserClassBuilderTest::testAddUserInterfaceImplementation	pending	
-tests/StrTest.php	StrTest::testAddSuffix	pending	
-tests/StrTest.php	StrTest::testAsCamelCase	pending	
-tests/StrTest.php	StrTest::testAsClassName	pending	
-tests/StrTest.php	StrTest::testAsHumanWords	pending	
-tests/StrTest.php	StrTest::testAsRouteName	pending	
-tests/StrTest.php	StrTest::testAsTwigVariable	pending	
-tests/StrTest.php	StrTest::testCamelCaseToPluralCamelCase	pending	
-tests/StrTest.php	StrTest::testGetNamespace	pending	
-tests/StrTest.php	StrTest::testHasSuffix	pending	
-tests/StrTest.php	StrTest::testHumanDiscriminatorBetweenTwoClasses	pending	
-tests/StrTest.php	StrTest::testPluralCamelCaseToSingular	pending	
-tests/StrTest.php	StrTest::testRemoveSuffix	pending	
-tests/StrTest.php	StrTest::testShortClassName	pending	
-tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testAddExtraDependencies	pending	
-tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testAddRequiredPackageVersions	pending	
-tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testGetDependencies	pending	
-tests/Util/AutoloaderUtilTest.php	AutoloaderUtilTest::testGetPathForFutureClass	pending	
-tests/Util/AutoloaderUtilTest.php	AutoloaderUtilTest::testIsNamespaceConfiguredToAutoload	pending	
-tests/Util/ClassDetailsTest.php	ClassDetailsTest::testHasAttribute	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassDeclaration	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassDeclarationWithExtends	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassName	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassNameRelativeNamespace	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassNameWithAbsoluteNamespace	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetFullClassName	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testIsFinal	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testNamespace	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testStaticConstructor	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testSuffix	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testWithExtendsAndImplements	pending	
-tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testWithImplements	pending	
-tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetArgumentsUse	pending	
-tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetDeclaration	pending	
-tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetName	pending	
-tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testIsStatic	pending	
-tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testReturnVoid	pending	
-tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testGetDeclaration	pending	
-tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testGetVariable	pending	
-tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testIsVariadic	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddAttributeToClass	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructor	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsConstructor	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsOnlyConstants	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsPropsAndMethods	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddEntityField	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddGetter	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddInterface	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddInterfaceToClassWithOtherInterface	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddManyToManyRelation	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddManyToOneRelation	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddMethodBuilder	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddMethodWithBody	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddOneToManyRelation	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddOneToOneRelation	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddProperty	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddPropertyToClassWithPropertyHooks	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddSetter	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitAlReadyExists	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitInEmptyClass	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithConstant	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithProperty	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithTrait	pending	
-tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testParsingPhp84PropertyHooks	pending	
-tests/Util/CliOutputHelperTest.php	CliOutputHelperTest::testCorrectCommandPrefixReturnedWhenUsingSymfonyBinary	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testAddDockerService	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testAddVolume	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testComposeFileVersion	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testExposePorts	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testGetComposeDataReturnsEmptyComposeFileOnEmpty	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testRemoveDockerService	pending	
-tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testServiceExists	pending	
-tests/Util/ComposerAutoloaderFinderTest.php	ComposerAutoloaderFinderTest::testGetClassLoader	pending	
-tests/Util/ComposerAutoloaderFinderTest.php	ComposerAutoloaderFinderTest::testGetClassLoaderWhenItIsEmpty	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testAliasOnClassName	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetClassData	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetDecorateAttributeDeclaration	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetPublicMethods	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetPublicMethodsWithVariadicArgument	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetShortNameInnerType	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testInvalid	pending	
-tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testInvalidOnInvalid	pending	
-tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsExcludesNonEnumClasses	pending	
-tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsReturnsEmptyArrayWhenSrcDirDoesNotExist	pending	
-tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsReturnsEnumClasses	pending	
-tests/Util/MakerFileLinkFormatterTest.php	MakerFileLinkFormatterTest::testMakeLinkedPath	pending	
-tests/Util/PhpCompatUtilTest.php	PhpCompatUtilTest::testFallBackToPhpVersionWithoutLockFile	pending	
-tests/Util/PhpCompatUtilTest.php	PhpCompatUtilTest::testWithoutPlatformVersionSet	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testConfiguresClassDataWithRootNamespace	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testGetFinalClassDeclaration	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteAttributes	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteIndentation	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteMethods	pending	
-tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteTrailingNewLine	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testComplexStatements	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testHasUseStatement	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementShortName	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatements	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementsWithAliases	pending	
-tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementsWithDuplicates	pending	
-tests/Util/YamlSourceManipulatorTest.php	YamlSourceManipulatorTest::testSetData	pending	
-tests/Util/fixtures/add_method/UserEmpty_with_newMethod.php	User::testAddNewMethod	pending	
-tests/ValidatorTest.php	ValidatorTest::testAllowedInterface	pending	
-tests/ValidatorTest.php	ValidatorTest::testEmptyAllowedInterface	pending	
-tests/ValidatorTest.php	ValidatorTest::testEntityDoesNotExist	pending	
-tests/ValidatorTest.php	ValidatorTest::testEntityExists	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidClassName	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidEncodingInClassName	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidLength	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidPrecision	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidScale	pending	
-tests/ValidatorTest.php	ValidatorTest::testInvalidateEmailAddress	pending	
-tests/ValidatorTest.php	ValidatorTest::testNonExistingAllowedInterface	pending	
-tests/ValidatorTest.php	ValidatorTest::testNotAllowedInterface	pending	
-tests/ValidatorTest.php	ValidatorTest::testRegisteredEntitiesExists	pending	
-tests/ValidatorTest.php	ValidatorTest::testServiceDoesNotExists	pending	
-tests/ValidatorTest.php	ValidatorTest::testServiceExists	pending	
-tests/ValidatorTest.php	ValidatorTest::testValidateClassName	pending	
-tests/ValidatorTest.php	ValidatorTest::testValidateEmailAddress	pending	
-tests/ValidatorTest.php	ValidatorTest::testValidateLength	pending	
-tests/ValidatorTest.php	ValidatorTest::testValidatePrecision	pending	
-tests/ValidatorTest.php	ValidatorTest::testValidateScale	pending	
-tests/fixtures/make-command/tests/it_makes_a_command.php	GeneratedCommandTest::testCommand	pending	
-tests/fixtures/make-command/tests/it_makes_a_command_in_custom_namespace.php	GeneratedCommandTest::testCommand	pending	
-tests/fixtures/make-command/tests/it_makes_a_command_with_arguments_and_options.php	GeneratedCommandTest::testCommand	pending	
-tests/fixtures/make-controller/tests/it_generates_a_controller.php	GeneratedControllerTest::testController	pending	
-tests/fixtures/make-controller/tests/it_generates_a_controller_with_twig.php	GeneratedControllerTest::testController	pending	
-tests/fixtures/make-controller/tests/it_generates_an_invokable_controller.php	GeneratedControllerTest::testControllerInvokability	pending	
-tests/fixtures/make-controller/tests/it_generates_an_invokable_controller.php	GeneratedControllerTest::testControllerValidity	pending	
-tests/fixtures/make-crud/tests/it_generates_basic_crud.php	GeneratedCrudControllerTest::testIndexAction	pending	
-tests/fixtures/make-crud/tests/it_generates_correct_class_methods.php	GeneratedCrudControllerTest::testGeneratedTestsHasCorrectGettersAndSetters	pending	
-tests/fixtures/make-crud/tests/it_generates_crud_with_custom_controller.php	GeneratedCrudControllerTest::testIndexAction	pending	
-tests/fixtures/make-crud/tests/it_generates_crud_with_custom_root_namespace.php	GeneratedCrudControllerTest::testIndexAction	pending	
-tests/fixtures/make-decorator/tests/it_generates_basic_implements.php	GeneratedDecoratorTest::testGeneratedDecorator	pending	
-tests/fixtures/make-decorator/tests/it_generates_force_extends.php	GeneratedDecoratorTest::testGeneratedDecorator	pending	
-tests/fixtures/make-decorator/tests/it_generates_multiple_implements.php	GeneratedDecoratorTest::testGeneratedDecorator	pending	
-tests/fixtures/make-entity/tests/it_adds_many_to_many_simple.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_adds_many_to_many_with_custom_root_namespace.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_adds_many_to_one_self_referencing.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_adds_one_to_many_simple.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_adds_one_to_one_simple.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_creates_class_that_matches_existing_namespace.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_regenerates_embeddable_entity.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_regenerates_embedded_entities.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_regenerates_entities.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_regenerates_with_overwrite.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-entity/tests/it_updates_entity_many_to_one_no_inverse.php	GeneratedEntityTest::testGeneratedEntity	pending	
-tests/fixtures/make-form/tests/it_generates_basic_form.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_embeddable_entity.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_entity.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_many_to_many_relation.php	GeneratedFormTest::testGeneratedFormWithMultipleChoices	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_many_to_one_relation.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_non_entity_dto.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_one_to_many_relation.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_one_to_one_relation.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-form/tests/it_generates_form_with_single_table_inheritance_entity.php	GeneratedFormTest::testGeneratedForm	pending	
-tests/fixtures/make-message/tests/it_generates_basic_message.php	GeneratedMessageHandlerTest::testGeneratedMessage	pending	
-tests/fixtures/make-message/tests/it_generates_message_with_transport.php	GeneratedMessageHandlerTest::testGeneratedMessage	pending	
-tests/fixtures/make-registration-form/tests/it_generates_registration_form_with_verification.php	RegistrationFormTest::testRegistrationSuccessful	pending	
-tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testRegistrationSuccessful	pending	
-tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testRegistrationValidationError	pending	
-tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testVerifiedPropertyNotAddedToUserEntity	pending	
-tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testCheckEmailPageIsAlwaysAccessible	pending	
-tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testResetRequestRoute	pending	
-tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testResetRequestRouteDeniesInvalidToken	pending	
-tests/fixtures/make-twig-component/tests/it_generates_live_component.php	GeneratedLiveComponentTest::testController	pending	
-tests/fixtures/make-twig-component/tests/it_generates_twig_component.php	GeneratedTwigComponentTest::testController	pending	
-tests/fixtures/make-user/tests/it_generates_entity_with_password.php	GeneratedUserTest::testGeneratedEntity	pending	
-tests/fixtures/make-user/tests/it_generates_entity_with_password_and_ulid.php	GeneratedUserTest::testGeneratedEntity	pending	
-tests/fixtures/make-user/tests/it_generates_entity_with_password_and_uuid.php	GeneratedUserTest::testGeneratedEntity	pending	
-tests/fixtures/make-user/tests/it_generates_non_entity_no_password.php	GeneratedUserTest::testGeneratedEntity	pending	
-tests/fixtures/security/make-form-login/LoginTest.php	LoginTest::testLogin	pending	
+tests/BundleConfigurationTest.php	BundleConfigurationTest::testAllOptionsConfigured	ported	crates/maker-bundle/tests/bundle_configuration_test.rs::test_all_options_configured
+tests/BundleConfigurationTest.php	BundleConfigurationTest::testDefaultConfiguration	ported	crates/maker-bundle/tests/bundle_configuration_test.rs::test_default_configuration
+tests/BundleConfigurationTest.php	BundleConfigurationTest::testInvalidRootNamespaceWithReservedKeyword	ported	crates/maker-bundle/tests/bundle_configuration_test.rs::test_invalid_root_namespace_with_reserved_keyword
+tests/Command/MakerCommandTest.php	MakerCommandTest::testExceptionOnMissingDependencies	ported	crates/maker-bundle/tests/command/maker_command_test.rs::test_exception_on_missing_dependencies
+tests/Command/MakerCommandTest.php	MakerCommandTest::testExceptionOnUnknownRootNamespace	ported	crates/maker-bundle/tests/command/maker_command_test.rs::test_exception_on_unknown_root_namespace
+tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetAllRequiredDependencies	ported	crates/maker-bundle/tests/dependency_builder_test.rs::test_get_all_required_dependencies
+tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependencies	ported	crates/maker-bundle/tests/dependency_builder_test.rs::test_get_missing_dependencies
+tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependenciesBasedOnTraitsAndInterfaces	ported	crates/maker-bundle/tests/dependency_builder_test.rs::test_get_missing_dependencies_based_on_traits_and_interfaces
+tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingDependenciesNoMissingRequired	ported	crates/maker-bundle/tests/dependency_builder_test.rs::test_get_missing_dependencies_no_missing_required
+tests/DependencyBuilderTest.php	DependencyBuilderTest::testGetMissingPackagesMessage	ported	crates/maker-bundle/tests/dependency_builder_test.rs::test_get_missing_packages_message
+tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGetClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGetRealIds	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testGuessRealIds	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testInvalidGetClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/DependencyInjection/DecoratorHelperTest.php	DecoratorHelperTest::testSuggestIds	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testExceptionThrownWithInvalidDatabaseProvided	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testGetDefaultPorts	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testSkeletonReturnArrayForDesiredDatabase	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Docker/DatabaseServicesTest.php	DatabaseServicesTest::testSuggestedVersion	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Doctrine/DoctrineHelperTest.php	DoctrineHelperTest::testCanColumnTypeBeInferredByPropertyType	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Doctrine/DoctrineHelperTest.php	DoctrineHelperTest::testGetTypeConstant	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Doctrine/EntityRegeneratorTest.php	EntityRegeneratorTest::testRegenerateEntities	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameGivenEventAsClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameReturnsNoType	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/EventRegistryTest.php	EventRegistryTest::testGetEventClassNameReturnsType	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/EventRegistryTest.php	EventRegistryTest::testGetNewEventClassNameFromStandardList	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/EventRegistryTest.php	EventRegistryTest::testGetOldEventClassNameFromStandardList	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/FileManagerTest.php	FileManagerTest::testAbsolutizePath	ported	crates/maker-bundle/tests/file_manager_test.rs::test_absolutize_path
+tests/FileManagerTest.php	FileManagerTest::testIsPathInVendor	ported	crates/maker-bundle/tests/file_manager_test.rs::test_is_path_in_vendor
+tests/FileManagerTest.php	FileManagerTest::testPathForTemplate	ported	crates/maker-bundle/tests/file_manager_test.rs::test_path_for_template
+tests/FileManagerTest.php	FileManagerTest::testRelativizePath	ported	crates/maker-bundle/tests/file_manager_test.rs::test_relativize_path
+tests/FileManagerTest.php	FileManagerTest::testWithMakerFileLinkFormatter	ported	crates/maker-bundle/tests/file_manager_test.rs::test_with_maker_file_link_formatter
+tests/GeneratorTest.php	GeneratorTest::testCreateClassNameDetails	ported	crates/maker-bundle/tests/generator_test.rs::test_create_class_name_details
+tests/GeneratorTwigHelperTest.php	GeneratorTwigHelperTest::testGetEntityFieldPrintCode	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/FunctionalTest.php	FunctionalTest::testWiring	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeAuthenticatorTest.php	MakeAuthenticatorTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeCommandTest.php	MakeCommandTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeControllerTest.php	MakeControllerTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeCrudTest.php	MakeCrudTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeDecoratorTest.php	MakeDecoratorTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeDockerDatabaseTest.php	MakeDockerDatabaseTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeEntityTest.php	MakeEntityTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeFixturesTest.php	MakeFixturesTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeFormTest.php	MakeFormTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeFunctionalTestTest.php	MakeFunctionalTestTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeListenerTest.php	MakeListenerTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeMessageTest.php	MakeMessageTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeMessengerMiddlewareTest.php	MakeMessengerMiddlewareTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeMigrationTest.php	MakeMigrationTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeRegistrationFormTest.php	MakeRegistrationFormTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeResetPasswordTest.php	MakeResetPasswordTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeScheduleTest.php	MakeScheduleTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeSerializerEncoderTest.php	MakeSerializerEncoderTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeSerializerNormalizerTest.php	MakeSerializerNormalizerTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeStimulusControllerTest.php	MakeStimulusControllerTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeSubscriberTest.php	MakeSubscriberTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeTestTest.php	MakeTestTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeTwigComponentTest.php	MakeTwigComponentTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeTwigExtensionTest.php	MakeTwigExtensionTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeUnitTestTest.php	MakeUnitTestTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeUserTest.php	MakeUserTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeValidatorTest.php	MakeValidatorTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeVoterTest.php	MakeVoterTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/MakeWebhookTest.php	MakeWebhookTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/Security/MakeCustomAuthenticatorTest.php	MakeCustomAuthenticatorTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Maker/Security/MakeFormLoginTest.php	MakeFormLoginTest::testExecute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/RegexTest.php	RegexTest::testMakerTestEnvironmentGeneratedFilesRegex	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/RegexTest.php	RegexTest::testWebhookNameRegex	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGetAuthenticatorsFromConfig	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessEmailField	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessEmailGetter	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessFirewallName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessPasswordSetter	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessUserClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/InteractiveSecurityHelperTest.php	InteractiveSecurityHelperTest::testGuessUserNameField	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForAuthenticator	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForFormLogin	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForJsonLogin	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForLogout	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityConfigUpdaterTest.php	SecurityConfigUpdaterTest::testUpdateForUserClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLoginAndLogoutMethod	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLoginMethod	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/SecurityControllerBuilderTest.php	SecurityControllerBuilderTest::testLogoutMethod	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Security/UserClassBuilderTest.php	UserClassBuilderTest::testAddUserInterfaceImplementation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/StrTest.php	StrTest::testAddSuffix	ported	crates/maker-bundle/tests/str_test.rs::test_add_suffix
+tests/StrTest.php	StrTest::testAsCamelCase	ported	crates/maker-bundle/tests/str_test.rs::test_as_camel_case
+tests/StrTest.php	StrTest::testAsClassName	ported	crates/maker-bundle/tests/str_test.rs::test_as_class_name
+tests/StrTest.php	StrTest::testAsHumanWords	ported	crates/maker-bundle/tests/str_test.rs::test_as_human_words
+tests/StrTest.php	StrTest::testAsRouteName	ported	crates/maker-bundle/tests/str_test.rs::test_as_route_name
+tests/StrTest.php	StrTest::testAsTwigVariable	ported	crates/maker-bundle/tests/str_test.rs::test_as_twig_variable
+tests/StrTest.php	StrTest::testCamelCaseToPluralCamelCase	ported	crates/maker-bundle/tests/str_test.rs::test_camel_case_to_plural_camel_case
+tests/StrTest.php	StrTest::testGetNamespace	ported	crates/maker-bundle/tests/str_test.rs::test_get_namespace
+tests/StrTest.php	StrTest::testHasSuffix	ported	crates/maker-bundle/tests/str_test.rs::test_has_suffix
+tests/StrTest.php	StrTest::testHumanDiscriminatorBetweenTwoClasses	ported	crates/maker-bundle/tests/str_test.rs::test_human_discriminator_between_two_classes
+tests/StrTest.php	StrTest::testPluralCamelCaseToSingular	ported	crates/maker-bundle/tests/str_test.rs::test_plural_camel_case_to_singular
+tests/StrTest.php	StrTest::testRemoveSuffix	ported	crates/maker-bundle/tests/str_test.rs::test_remove_suffix
+tests/StrTest.php	StrTest::testShortClassName	ported	crates/maker-bundle/tests/str_test.rs::test_short_class_name
+tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testAddExtraDependencies	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testAddRequiredPackageVersions	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Test/MakerTestDetailsTest.php	MakerTestDetailsTest::testGetDependencies	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/AutoloaderUtilTest.php	AutoloaderUtilTest::testGetPathForFutureClass	ported	crates/maker-bundle/tests/util/autoloader_util_test.rs::test_get_path_for_future_class
+tests/Util/AutoloaderUtilTest.php	AutoloaderUtilTest::testIsNamespaceConfiguredToAutoload	ported	crates/maker-bundle/tests/util/autoloader_util_test.rs::test_is_namespace_configured_to_autoload
+tests/Util/ClassDetailsTest.php	ClassDetailsTest::testHasAttribute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassDeclaration	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassDeclarationWithExtends	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassNameRelativeNamespace	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetClassNameWithAbsoluteNamespace	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testGetFullClassName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testIsFinal	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testNamespace	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testStaticConstructor	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testSuffix	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testWithExtendsAndImplements	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassDataTest.php	ClassDataTest::testWithImplements	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetArgumentsUse	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetDeclaration	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testGetName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testIsStatic	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/ClassMethodTest.php	ClassMethodTest::testReturnVoid	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testGetDeclaration	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testGetVariable	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSource/MethodArgumentTest.php	MethodArgumentTest::testIsVariadic	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddAttributeToClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructor	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsConstructor	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsOnlyConstants	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddConstructorInClassContainsPropsAndMethods	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddEntityField	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddGetter	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddInterfaceToClassWithOtherInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddManyToManyRelation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddManyToOneRelation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddMethodBuilder	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddMethodWithBody	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddOneToManyRelation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddOneToOneRelation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddProperty	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddPropertyToClassWithPropertyHooks	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddSetter	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitAlReadyExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitInEmptyClass	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithConstant	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithProperty	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testAddTraitWithTrait	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ClassSourceManipulatorTest.php	ClassSourceManipulatorTest::testParsingPhp84PropertyHooks	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/CliOutputHelperTest.php	CliOutputHelperTest::testCorrectCommandPrefixReturnedWhenUsingSymfonyBinary	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testAddDockerService	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testAddVolume	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testComposeFileVersion	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testExposePorts	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testGetComposeDataReturnsEmptyComposeFileOnEmpty	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testRemoveDockerService	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposeFileManipulatorTest.php	ComposeFileManipulatorTest::testServiceExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/ComposerAutoloaderFinderTest.php	ComposerAutoloaderFinderTest::testGetClassLoader	ported	crates/maker-bundle/tests/util/composer_autoloader_finder_test.rs::test_get_class_loader
+tests/Util/ComposerAutoloaderFinderTest.php	ComposerAutoloaderFinderTest::testGetClassLoaderWhenItIsEmpty	ported	crates/maker-bundle/tests/util/composer_autoloader_finder_test.rs::test_get_class_loader_when_it_is_empty
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testAliasOnClassName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetClassData	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetDecorateAttributeDeclaration	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetPublicMethods	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetPublicMethodsWithVariadicArgument	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testGetShortNameInnerType	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testInvalid	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/DecoratorInfoTest.php	DecoratorInfoTest::testInvalidOnInvalid	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsExcludesNonEnumClasses	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsReturnsEmptyArrayWhenSrcDirDoesNotExist	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/EnumHelperTest.php	EnumHelperTest::testGetAllEnumsReturnsEnumClasses	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/MakerFileLinkFormatterTest.php	MakerFileLinkFormatterTest::testMakeLinkedPath	ported	crates/maker-bundle/tests/util/maker_file_link_formatter_test.rs::test_make_linked_path
+tests/Util/PhpCompatUtilTest.php	PhpCompatUtilTest::testFallBackToPhpVersionWithoutLockFile	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/PhpCompatUtilTest.php	PhpCompatUtilTest::testWithoutPlatformVersionSet	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testConfiguresClassDataWithRootNamespace	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testGetFinalClassDeclaration	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteAttributes	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteIndentation	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteMethods	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/TemplateComponentGeneratorTest.php	TemplateComponentGeneratorTest::testRouteTrailingNewLine	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testComplexStatements	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testHasUseStatement	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementShortName	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatements	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementsWithAliases	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/UseStatementGeneratorTest.php	UseStatementGeneratorTest::testUseStatementsWithDuplicates	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/YamlSourceManipulatorTest.php	YamlSourceManipulatorTest::testSetData	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/Util/fixtures/add_method/UserEmpty_with_newMethod.php	User::testAddNewMethod	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testAllowedInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testEmptyAllowedInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testEntityDoesNotExist	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testEntityExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testInvalidClassName	ported	crates/maker-bundle/tests/validator_test.rs::test_invalid_class_name
+tests/ValidatorTest.php	ValidatorTest::testInvalidEncodingInClassName	ported	crates/maker-bundle/tests/validator_test.rs::test_invalid_encoding_in_class_name
+tests/ValidatorTest.php	ValidatorTest::testInvalidLength	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testInvalidPrecision	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testInvalidScale	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testInvalidateEmailAddress	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testNonExistingAllowedInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testNotAllowedInterface	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testRegisteredEntitiesExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testServiceDoesNotExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testServiceExists	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testValidateClassName	ported	crates/maker-bundle/tests/validator_test.rs::test_validate_class_name
+tests/ValidatorTest.php	ValidatorTest::testValidateEmailAddress	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testValidateLength	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testValidatePrecision	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/ValidatorTest.php	ValidatorTest::testValidateScale	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-command/tests/it_makes_a_command.php	GeneratedCommandTest::testCommand	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-command/tests/it_makes_a_command_in_custom_namespace.php	GeneratedCommandTest::testCommand	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-command/tests/it_makes_a_command_with_arguments_and_options.php	GeneratedCommandTest::testCommand	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-controller/tests/it_generates_a_controller.php	GeneratedControllerTest::testController	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-controller/tests/it_generates_a_controller_with_twig.php	GeneratedControllerTest::testController	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-controller/tests/it_generates_an_invokable_controller.php	GeneratedControllerTest::testControllerInvokability	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-controller/tests/it_generates_an_invokable_controller.php	GeneratedControllerTest::testControllerValidity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-crud/tests/it_generates_basic_crud.php	GeneratedCrudControllerTest::testIndexAction	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-crud/tests/it_generates_correct_class_methods.php	GeneratedCrudControllerTest::testGeneratedTestsHasCorrectGettersAndSetters	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-crud/tests/it_generates_crud_with_custom_controller.php	GeneratedCrudControllerTest::testIndexAction	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-crud/tests/it_generates_crud_with_custom_root_namespace.php	GeneratedCrudControllerTest::testIndexAction	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-decorator/tests/it_generates_basic_implements.php	GeneratedDecoratorTest::testGeneratedDecorator	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-decorator/tests/it_generates_force_extends.php	GeneratedDecoratorTest::testGeneratedDecorator	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-decorator/tests/it_generates_multiple_implements.php	GeneratedDecoratorTest::testGeneratedDecorator	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_adds_many_to_many_simple.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_adds_many_to_many_with_custom_root_namespace.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_adds_many_to_one_self_referencing.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_adds_one_to_many_simple.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_adds_one_to_one_simple.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_creates_class_that_matches_existing_namespace.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_regenerates_embeddable_entity.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_regenerates_embedded_entities.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_regenerates_entities.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_regenerates_with_overwrite.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-entity/tests/it_updates_entity_many_to_one_no_inverse.php	GeneratedEntityTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_basic_form.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_embeddable_entity.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_entity.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_many_to_many_relation.php	GeneratedFormTest::testGeneratedFormWithMultipleChoices	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_many_to_one_relation.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_non_entity_dto.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_one_to_many_relation.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_one_to_one_relation.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-form/tests/it_generates_form_with_single_table_inheritance_entity.php	GeneratedFormTest::testGeneratedForm	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-message/tests/it_generates_basic_message.php	GeneratedMessageHandlerTest::testGeneratedMessage	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-message/tests/it_generates_message_with_transport.php	GeneratedMessageHandlerTest::testGeneratedMessage	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-registration-form/tests/it_generates_registration_form_with_verification.php	RegistrationFormTest::testRegistrationSuccessful	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testRegistrationSuccessful	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testRegistrationValidationError	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-registration-form/tests/it_generates_registration_with_entity_and_authenticator.php	RegistrationFormTest::testVerifiedPropertyNotAddedToUserEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testCheckEmailPageIsAlwaysAccessible	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testResetRequestRoute	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-reset-password/tests/it_generates_with_normal_setup.php	ResetPasswordFunctionalTest::testResetRequestRouteDeniesInvalidToken	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-twig-component/tests/it_generates_live_component.php	GeneratedLiveComponentTest::testController	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-twig-component/tests/it_generates_twig_component.php	GeneratedTwigComponentTest::testController	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-user/tests/it_generates_entity_with_password.php	GeneratedUserTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-user/tests/it_generates_entity_with_password_and_ulid.php	GeneratedUserTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-user/tests/it_generates_entity_with_password_and_uuid.php	GeneratedUserTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/make-user/tests/it_generates_non_entity_no_password.php	GeneratedUserTest::testGeneratedEntity	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
+tests/fixtures/security/make-form-login/LoginTest.php	LoginTest::testLogin	n/a: only the parts that zenstruck/foundry uses are ported (owner's decision, 2026-12-25)	
