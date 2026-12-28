@@ -71,6 +71,9 @@ The class and test lists name these parts `n/a`, by the owner's decision of
 | symfony/maker-bundle | 255 | 37 | 218 | 0 |
 | **Total** | 255 | 37 | 218 | 0 |
 
+[docs/differences.md](docs/differences.md) lists the differences from PHP,
+each with its issue.
+
 ## Checks
 
 There is no hosted CI. Run every gate locally, from any directory:
