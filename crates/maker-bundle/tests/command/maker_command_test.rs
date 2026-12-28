@@ -13,7 +13,7 @@ use maker_bundle::{
     ConsoleStyle, DependencyBuilder, Generator, InputConfiguration, MakerInterface,
     RuntimeCommandException,
 };
-use php_value::PhpArray;
+use php2rs_compatibility_tools::value::PhpArray;
 use symfony_console::command::command::Command;
 use symfony_console::exception::Result;
 use symfony_console::input::input::Input;

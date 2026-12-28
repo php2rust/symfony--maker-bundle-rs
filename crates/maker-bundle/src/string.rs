@@ -10,8 +10,10 @@
 use std::sync::OnceLock;
 
 use doctrine_inflector::{Inflector, InflectorError, InflectorFactory};
-use php_value::string::{WORD_SEPARATORS, lcfirst, str_replace, trim, truthy, ucfirst, ucwords};
-use php_value::{PhpString, Thrown, Value, compare, ops, random};
+use php2rs_compatibility_tools::value::string::{
+    WORD_SEPARATORS, lcfirst, str_replace, trim, truthy, ucfirst, ucwords,
+};
+use php2rs_compatibility_tools::value::{PhpString, Thrown, Value, compare, ops, random};
 use symfony_dependency_injection::Container;
 
 /// `final class Str`.

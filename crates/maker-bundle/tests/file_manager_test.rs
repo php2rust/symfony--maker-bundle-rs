@@ -10,7 +10,7 @@ use std::{env, fs, process};
 
 use maker_bundle::util::MakerFileLinkFormatter;
 use maker_bundle::{ConsoleStyle, FileManager};
-use php_value::{PhpArray, path};
+use php2rs_compatibility_tools::value::{PhpArray, path};
 use rstest::rstest;
 use symfony_console::input::input::Input;
 use symfony_console::output::output::BufferedOutput;

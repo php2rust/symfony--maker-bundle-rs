@@ -8,7 +8,7 @@
 //!
 //! Upstream: none
 
-use php_value::{PhpString, Thrown};
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
 
 /// The variables `Generator` adds to a template's own.
 #[derive(Debug, Clone, PartialEq, Eq)]

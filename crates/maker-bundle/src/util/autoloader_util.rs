@@ -13,7 +13,7 @@
 
 use std::sync::Arc;
 
-use php_value::{PhpString, Thrown, path};
+use php2rs_compatibility_tools::value::{PhpString, Thrown, path};
 use symfony_error_handler::engine::ClassLoader;
 
 use super::ComposerAutoloaderFinder;

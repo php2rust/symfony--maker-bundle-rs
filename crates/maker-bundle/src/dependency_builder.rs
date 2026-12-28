@@ -10,7 +10,7 @@
 //!
 //! Upstream: symfony/maker-bundle src/DependencyBuilder.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 use symfony_error_handler::engine;
 use symfony_error_handler::engine::ClassKind;
 

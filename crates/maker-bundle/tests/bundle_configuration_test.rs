@@ -8,7 +8,7 @@
 use std::sync::Arc;
 
 use maker_bundle::MakerBundle;
-use php_value::{Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, php_array};
 use symfony_config::definition::Configuration;
 use symfony_config::{Class, Error, Processor};
 
