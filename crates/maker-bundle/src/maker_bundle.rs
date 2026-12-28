@@ -20,7 +20,7 @@
 use std::result::Result as ConfigResult;
 use std::sync::Arc;
 
-use php_value::{Key, PhpArray, PhpString, Value};
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpString, Value};
 use symfony_config::Error as ConfigError;
 use symfony_config::definition::{Class, ConfigurableInterface, DefinitionConfigurator};
 use symfony_dependency_injection::compiler::{Pass, PassType};

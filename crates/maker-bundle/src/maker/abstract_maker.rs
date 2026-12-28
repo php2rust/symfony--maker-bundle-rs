@@ -9,7 +9,7 @@
 //!
 //! Upstream: symfony/maker-bundle src/Maker/AbstractMaker.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 use symfony_console::exception::Result as ConsoleResult;
 use symfony_console::output::output::OUTPUT_NORMAL;
 

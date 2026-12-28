@@ -9,7 +9,7 @@ use maker_bundle::command::MakerCommand;
 use maker_bundle::dependency_injection::compiler_pass::MakeCommandRegistrationPass;
 use maker_bundle::maker::MAKER_INTERFACE;
 use maker_bundle::services::{register_classes, with_command};
-use php_value::{PhpArray, php_array};
+use php2rs_compatibility_tools::value::{PhpArray, php_array};
 use symfony_dependency_injection::class_metadata::{ClassMetadata, ClassRegistry};
 use symfony_dependency_injection::compiler::CompilerPassInterface;
 use symfony_dependency_injection::{ContainerBuilder, Definition, Result};

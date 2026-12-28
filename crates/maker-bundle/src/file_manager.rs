@@ -16,8 +16,8 @@
 
 use std::sync::Arc;
 
-use php_value::string::{str_replace, truthy};
-use php_value::{PhpString, Thrown};
+use php2rs_compatibility_tools::value::string::{str_replace, truthy};
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
 use symfony_console::exception::ConsoleError;
 use symfony_filesystem::{Filesystem, php};
 use symfony_finder::fs;

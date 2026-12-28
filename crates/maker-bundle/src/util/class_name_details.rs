@@ -5,8 +5,8 @@
 //!
 //! Upstream: symfony/maker-bundle src/Util/ClassNameDetails.php
 
-use php_value::PhpString;
-use php_value::string::str_replace;
+use php2rs_compatibility_tools::value::PhpString;
+use php2rs_compatibility_tools::value::string::str_replace;
 
 use crate::string::{Str, trim_byte};
 

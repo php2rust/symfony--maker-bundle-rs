@@ -9,7 +9,7 @@
 use std::result::Result as EventResult;
 use std::sync::atomic::{AtomicBool, Ordering};
 
-use php_value::{PhpArray, Thrown, Value};
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
 use symfony_console::console_events;
 use symfony_console::event::console_error_event::ConsoleErrorEvent;
 use symfony_console::event::console_terminate_event::ConsoleTerminateEvent;

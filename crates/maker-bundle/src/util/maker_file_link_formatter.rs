@@ -8,8 +8,8 @@
 
 use std::sync::Mutex;
 
-use php_value::env::getenv;
-use php_value::string::truthy;
+use php2rs_compatibility_tools::value::env::getenv;
+use php2rs_compatibility_tools::value::string::truthy;
 use symfony_console::formatter::output_formatter_style::OutputFormatterStyle;
 use symfony_error_handler::error_renderer::file_link_formatter::FileLinkFormatter;
 

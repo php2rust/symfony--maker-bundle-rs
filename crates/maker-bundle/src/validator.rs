@@ -12,7 +12,7 @@
 
 use std::str;
 
-use php_value::{PhpString, Thrown};
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
 use symfony_error_handler::engine;
 use symfony_error_handler::engine::ClassKind;
 

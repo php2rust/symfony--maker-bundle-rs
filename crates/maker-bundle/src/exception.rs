@@ -7,7 +7,7 @@
 //!
 //! Upstream: symfony/maker-bundle src/Exception/RuntimeCommandException.php
 
-use php_value::{PhpString, Thrown};
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
 
 /// `final class RuntimeCommandException extends \RuntimeException
 /// implements ExceptionInterface`.
